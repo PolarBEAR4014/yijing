@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #14110c;
+  --color-surface: #241c14;
+  --color-fg: #f3ead7;
+  --color-muted: #b5a48a;
+  --color-primary: #c6a15b;
+  --font-serif: "WenQuanYi Zen Hei", "Noto Serif TC", "Songti TC", serif;
+  --radius-card: 1rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-serif);
+  }
+}
